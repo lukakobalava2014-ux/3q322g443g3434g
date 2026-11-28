@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bluescythexx",
+	"version": "${version}",
+	"name": "B L U E S C Y T H E X",
+	"description": "Spawner ESP and combat practice helpers with a GUI. Open it with Backspace.",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/bluescythexx/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.bluescythexx.BlueScytheXX"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
